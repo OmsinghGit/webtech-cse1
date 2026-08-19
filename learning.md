@@ -527,7 +527,7 @@ Attributes provide **additional information** about an HTML element.
     Google
 </a>
 ```
-
+ 
 Here:
 
 * `href` → Attribute
@@ -677,7 +677,7 @@ JavaScript can be added using `<script>`.
 | `span`     | Inline container          |
 | `a`        | Link                      |
 | `img`      | Image                     |
-| `ul`       | Unordered list            |
+| `ul`       | Unordered `list`          -|
 | `ol`       | Ordered list              |
 | `li`       | List item                 |
 | `table`    | Table                     |
@@ -904,3 +904,11 @@ For learning HTML properly, follow this order:
 16. HTML + JavaScript
 
 > **Important:** HTML has many more specialized tags, but these are the **core tags you should know before moving to CSS and JavaScript**.
+
+
+<ul> → Unordered List → Bullets
+<ol> → Ordered List   → Numbers
+<dl> → Description List
+<li> → List Item
+<dt> → Description Term
+<dd> → Description Details
