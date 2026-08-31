@@ -1,0 +1,49 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* Main profile block */
+.profile {
+    width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #333;
+}
+
+/* Student image */
+.student-img {
+    width: 180px;
+    height: 180px;
+    margin: 10px auto;
+    display: block;
+    border: 4px solid #333;
+    object-fit: cover;
+}
+
+/* Student name */
+.student-name {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #e6f2ff;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+/* Course */
+.course {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #f0f8ff;
+    border: 1px solid #333;
+}
+
+/* Description */
+.description {
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #fff8dc;
+    border: 1px solid #333;
+    line-height: 1.5;
+}
